@@ -1,0 +1,85 @@
+#x=10
+#y=2.56
+#sum=x+y
+#print(sum)
+#print(type(sum))
+#a=True
+#b=10
+#sum=a+b
+#print(sum)
+#print(type(sum))
+#a=10
+#b=True
+#c=2.5
+#d=2+3j
+#print(type(d))
+#print(type(d+a))
+#print(type(d+c))
+#print(type(c+b))
+#a=10
+#b=2
+#div=10/2
+#print(div)
+#a=10.34
+#print(type(a-10))
+#print(type(a-0.34))
+#x=10
+#y=20
+#sum=x+y
+#print("The sum value is :" ,sum)
+#print("The sum value is :" + str(sum))
+#print(type(sum))
+#x="10"
+#y=int(x)
+#print(type(y))
+#x=2.56
+#y=round(x)
+#print(type(y))
+#print(y)
+#x="23.56"
+#b=float(x)
+#print(b)
+#print(type(b))
+#x=10
+#b=float(x)
+#print(b)
+#print(str(10))
+#print(str(2.45))
+#print(str([1,2,3,4,5]))
+#print(type(str({1,2,3,4,5})))
+#print(int(2.5))
+#print(int("avd"))
+#print(int(True))
+#print(int(20))
+#print(float("20"))
+#print(float(10))
+#print(float("23.77"))
+#print(float(False))
+#lis=[1,2,2,3,3,4,"avd","avd",2.34]
+#print(set(lis))
+#print(tuple(lis))
+#t=(1,2,3,"avd",2.56,1,2)
+#print(set(t))
+#print(list(t))
+#s={1,2,3,4,5}
+#print(s[0])
+#print(list(s))
+student_name = {
+    "name" : "rahul",
+    "roll" : 12,
+    "subject" : "python"
+    }
+#print(student_name)
+#print(list(student_name))
+#print(list(student_name.values()))
+#print(list(student_name.items()))
+#list=[('name','rahul'),('roll',40),('subject','python')]
+#d=dict(list)
+#print(d)
+#list=[("name","rahul"),("roll",12)]
+#d=dict(list)
+#print(d)
+#x=3
+#y=20
+#city="ctc"
+#print(f"The roll no of student is {x} and he is living in {city}")
