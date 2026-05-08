@@ -71,8 +71,8 @@ student_name = {
     }
 #print(student_name)
 #print(list(student_name))
-#print(list(student_name.values()))
-#print(list(student_name.items()))
+print(list(student_name.values()))
+print(list(student_name.items()))
 #list=[('name','rahul'),('roll',40),('subject','python')]
 #d=dict(list)
 #print(d)
